@@ -21,3 +21,5 @@ if the driver has a `WDKTestCert` outer layer wrapping a nested signature (`1.3.
 ## usage
 
 run `drvhash.exe` it prints `looking for driver` and opens a file picker for `.sys` files once you pick one it clears the console runs through the steps and prints `succesfully changed hash`
+
+## FORK FOR SUPPORT
